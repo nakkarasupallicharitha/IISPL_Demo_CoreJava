@@ -1,0 +1,15 @@
+# Eclipse / IDE files
+.classpath
+.project
+.settings/
+
+# Compiled files
+bin/
+out/
+target/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
